@@ -144,6 +144,8 @@ $COMPONENT_DIR/trivy_scan.sh
 # add interface rules
 ./network-config.sh
 
+$COMPONENTS_DIR/fix_initramfs.sh
+
 # clear history
 # Uncomment the line below if you are running this on a VM
 # $UTILS_DIR/clear_history.sh
